@@ -1,0 +1,6 @@
+{
+    "input_file": "./input.xlsx",
+    "temp_file": "./raw_data.json",
+    "output_file": "./output.xlsx",
+    "partition_per_number": 50
+}
